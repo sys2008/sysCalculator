@@ -1,36 +1,40 @@
-# sys计算器
+# sysToolbox · sysAI Calculator 7.0
 
-#### Description
-{**When you're done, you can delete the content in this README and update the file with details for others getting started with your repository**}
+> On-device LLM × exact arithmetic × a real Agent workspace. Everything runs locally.
 
-#### Software Architecture
-Software architecture description
+[![Version](https://img.shields.io/badge/version-7.0.0-blue.svg)](CHANGELOG.md)
+[![Platform](https://img.shields.io/badge/platform-Android%208%2B%20arm64-green.svg)](README.md)
+[![License](https://img.shields.io/badge/license-MIT-orange.svg)](LICENSE)
 
-#### Installation
+**sysToolbox (sysAI Calculator)** keeps fractions and radicals exact, runs GGUF / MNN models on your device, and in 7.0 adds a full **sys work Agent mode** plus a **proot Debian 13 environment** — so the model can call tools, edit files and finish long tasks.
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+> **This repository is an app release / download page only. No source code is stored here.**
+> Development repository: [calculator_android](https://github.com/sys2008/calculator_android).
 
-#### Instructions
+## Download
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+- **Latest version**: 7.0.0 stable (versionCode 107)
+- **APK**: [app-release-7.0.0-arm64.apk](../../releases/download/v7.0.0/app-release-7.0.0-arm64.apk)
+- **Requirements**: Android 8+ / arm64-v8a (no x86 builds)
+- [All releases](../../releases)
 
-#### Contribution
+Install the APK, then import a GGUF/MNN model or download one from the built-in market. Open **sys work** to chat; use the bottom-left floating button for the proot terminal.
 
-1.  Fork the repository
-2.  Create Feat_xxx branch
-3.  Commit your code
-4.  Create Pull Request
+## Highlights
 
+- **Exact math** — fractions, big integers, radicals, powers, factorials and equation solving without floating-point drift.
+- **sys work Agent** — one loop for local and remote models, 27 tools, allow/ask/deny permissions, parallel tools, sub-agents, todos, structured history, undo / edit-and-resend / queued sends.
+- **proot Debian 13** — terminal and agent commands run in `proot + /bin/bash`; persistent shell, apt/dpkg, Python and GNU tools.
+- **Dual engines** — GGUF via llama.cpp in a foreground service; MNN in the main process. Prefix cache, hybrid snapshots, q8 KV, Flash Attention, 4K–128K adaptive context and structured compaction.
+- **Multimodal UI** — image/multi-image/video input, voice calls, FluidMarkdown rendering, LM Studio-style model market, real vendor icons.
+- **Privacy first** — no telemetry, no upload; remote APIs only when you explicitly configure one.
 
-#### Gitee Feature
+## Changelog
 
-1.  You can use Readme\_XXX.md to support different languages, such as Readme\_en.md, Readme\_zh.md
-2.  Gitee blog [blog.gitee.com](https://blog.gitee.com)
-3.  Explore open source project [https://gitee.com/explore](https://gitee.com/explore)
-4.  The most valuable open source project [GVP](https://gitee.com/gvp)
-5.  The manual of Gitee [https://gitee.com/help](https://gitee.com/help)
-6.  The most popular members  [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+See [CHANGELOG.md](CHANGELOG.md) for every change from 6.0 to 7.0.
+
+## Credits & license
+
+llama.cpp, MNN, FluidMarkdown, Termux/proot, [OpenCode](https://github.com/sst/opencode), [DeepSeek harness](https://github.com/deepseek-ai/deepseek-harness).
+
+Developer: **Song Yangshuo**. MIT — see [LICENSE](LICENSE).
