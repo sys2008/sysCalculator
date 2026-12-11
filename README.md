@@ -2,7 +2,7 @@
 
 > 端侧大模型 × 精确科学计算 × Agent 工作环境 —— 全部在本地完成，数据不出设备。
 
-[![Version](https://img.shields.io/badge/version-7.0.0%28107%29-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.0.0%28108%29-blue.svg)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/platform-Android%208%2B%20arm64-green.svg)](README.md)
 [![License](https://img.shields.io/badge/license-MIT-orange.svg)](LICENSE)
 
@@ -15,8 +15,8 @@
 
 ## 📥 下载安装
 
-- **最新版本**：7.0.0(107) 正式版
-- **安装包**：[app-release-7.0.0-arm64.apk](../../releases/download/v7.0.0%28107%29/app-release-7.0.0-arm64.apk)
+- **最新版本**：7.0.0(108) 正式版
+- **安装包**：[app-release-7.0.0-arm64.apk](../../releases/download/v7.0.0%28108%29/app-release-7.0.0-arm64.apk)
 - **适用设备**：Android 8.0+ / arm64-v8a（暂不支持 x86）
 - [进入 Releases 查看全部版本](../../releases)
 
