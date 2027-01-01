@@ -2,7 +2,7 @@
 
 > On-device LLM × exact arithmetic × a real Agent workspace. Everything runs locally.
 
-[![Version](https://img.shields.io/badge/version-7.0.0%28110%29-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.0.0%28111%29-blue.svg)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/platform-Android%208%2B%20arm64-green.svg)](README.md)
 [![License](https://img.shields.io/badge/license-MIT-orange.svg)](LICENSE)
 
@@ -13,8 +13,8 @@
 
 ## Download
 
-- **Latest version**: 7.0.0(110) stable
-- **APK**: [app-release-7.0.0-arm64.apk](../../releases/download/v7.0.0%28110%29/app-release-7.0.0-arm64.apk)
+- **Latest version**: 7.0.0(111) stable
+- **APK**: [app-release-7.0.0-arm64.apk](../../releases/download/v7.0.0%28111%29/app-release-7.0.0-arm64.apk)
 - **Requirements**: Android 8+ / arm64-v8a (no x86 builds)
 - [All releases](../../releases)
 
